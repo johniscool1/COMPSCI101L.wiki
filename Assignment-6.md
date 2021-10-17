@@ -13,4 +13,8 @@ The Rules.
 •If they want to encrypt a word or sentence, ask for the phrase and then ask for the # to shiftby, once you encrypt the string, output the result to the user.
 •If they want to decrypt a word or sentence, ask for the string and the # of to shift by.  Then display the decrypted string to the user.•Go back to the main menu until they select quit.
 
-![Code 1](https://github.com/johniscool1/COMPSCI101L/blob/main/assignment%206/screenshots/code1.PNG)
+[code 1](https://github.com/johniscool1/COMPSCI101L/blob/main/assignment%206/screenshots/code1.PNG)
+
+[code 2](https://github.com/johniscool1/COMPSCI101L/blob/main/assignment%206/screenshots/code2.PNG)
+
+[Running the code](https://github.com/johniscool1/COMPSCI101L/blob/main/assignment%206/screenshots/example.PNG)
